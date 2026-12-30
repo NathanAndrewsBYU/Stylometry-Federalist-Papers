@@ -48,7 +48,7 @@ Consequences:
 
 ## 2. Representations
 
-Built from the same cleaned text (`clean_text`: remove `[...]` editorial brackets and trailing `PUBLIUS`, collapse whitespace).
+The idea here is to run each model through as many versions of the text as possible to see what they are actually detecting style from. ALl of these are built from the same cleaned text (`clean_text`: remove `[...]` editorial brackets and trailing `PUBLIUS`, collapse whitespace).
 
 | Code | Representation | How |
 |---|---|---|

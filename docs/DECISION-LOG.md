@@ -2,6 +2,11 @@
 
 Choices that could affect how results are interpreted. Newest first. Each entry says who decided and why.
 
+# 2026-12-30
+
+**D-012 Prose**
+- Claude will continue to write code, but all prose meant for reading by humans will be written by Nathan
+
 **D-011 Harness implementation choices.** (Claude, proposed, Nathan approved)
 - Arm B2 uses LZMA compression cross-entropy instead of a true PPM model. A pure-Python PPM is too slow for 1,000 permutations; LZMA's 8 MB dictionary holds a whole training corpus. A PPM can be swapped in behind the same interface later.
 - Permutation tests use the stratified 5-fold design only. Symmetric leave-one-out (20 repeats) is reported for the observed data but not permuted (it would need about 560,000 model fits per configuration).

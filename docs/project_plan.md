@@ -16,6 +16,8 @@ Contents
 3. Texts and the English Translation Question
 4. Phase C
 5. Phase D
+
+
 Phases
 
 - Phase A: Federalist Papers screen. Build an evaluation harness that works for all models. Run null/permutation tests and content-word masking on my existing GPT-2 model and a small set of alternatives. Drop all the models that leak topic or don’t perform well.

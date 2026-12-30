@@ -20,7 +20,7 @@ Contents
 
 Phases
 
-- Phase A: Federalist Papers screen. Build an evaluation harness that works for all models. Run null/permutation tests and content-word masking on my existing GPT-2 model and a small set of alternatives. Drop all the models that leak topic or don’t perform well.
+- Phase A: Screen models using the Federalist Papers. Build an evaluation harness that works for all models. Run null/permutation tests and content-word masking on my existing GPT-2 model and a small set of alternatives. Drop all the models that leak topic or don’t perform well.
  Gate 1.
 - Phase B: Jeremiah vs. Ezekiel in English, at Isaiah-matched corpus size. One calibration pair plus within-book null splits. Compare the Phase A finalists here, select one model on development data, and confirm it once on a locked set.
  Gate 2.

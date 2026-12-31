@@ -4,8 +4,11 @@ Choices that could affect how results are interpreted. Newest first. Each entry 
 
 # 2026-12-30
 
+**D-013 Project Plan** 
+I deleted most of `docs/project_plan.md`. I feel there is not much point making a detailed plan for the whole project until I collaborate and decide with my professor. 
+
 **D-012 Prose**
-- Claude will continue to write code, but all prose meant for reading by humans will be written by Nathan
+Claude will continue to write code, but all prose meant for reading by humans will be written by Nathan
 
 **D-011 Harness implementation choices.** (Claude, proposed, Nathan approved)
 - Arm B2 uses LZMA compression cross-entropy instead of a true PPM model. A pure-Python PPM is too slow for 1,000 permutations; LZMA's 8 MB dictionary holds a whole training corpus. A PPM can be swapped in behind the same interface later.

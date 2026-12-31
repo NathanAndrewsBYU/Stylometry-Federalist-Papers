@@ -3,7 +3,7 @@ Project: Do Proto-, Deutero- and Trito-Isaiah differ stylistically?
 
 0. Goal, framing and phases
 
-The goal is one peer-reviewed paper, within about two years, with Isaiah as the headline result. I am working as the research assistant of Ross Baron in the BYU religion department. Phase A of the plan is in #phase_a_plan.md. This plan is provisional and everything is subject to change.
+The goal is one peer-reviewed paper, within about two years, with Isaiah as the headline result. I am working as the research assistant of Ross Baron in the BYU religion department. Phase A of the plan is in `docs/phase_a_plan.md`. This plan is provisional and everything is subject to change.
 
 Question: does Proto-Isaiah (Isa 1-39) differ stylistically from Deutero-Isaiah (40-55) and a possible Trito-Isaiah (56-66) by more than ordinary same-author variation, after neutralizing topic? A positive result doesn’t prove multiple authors and a null result doesn’t prove one author, but it would provide a valuable data point.
 

@@ -6,7 +6,8 @@
 - Never handle Nathan's password or 2FA. Ask before any large job, job array, or GPU batch, stating cores, memory, GPUs, wall time and task count.
 
 ## Project documents
-- `docs/project_plan.md`: the governing plan (phases, gates, rules).
+- `docs/project_plan.md`: brief project plan and background
+- `docs/phase_a_plan.md`: governing plan for now
 - `legacy/cluster/ISAIAH_AUTHORSHIP_STYLOMETRY_HANDOFF.md` (local only, git-ignored): history, results so far, environment details.
 - `docs/DECISION-LOG.md`: every interpretation-relevant decision. Add to it.
 - `docs/`: plans and pre-registrations. Don't run a phase before its plan is approved.

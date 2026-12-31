@@ -17,7 +17,7 @@ All rows use leave-one-out validation on the Federalist Papers. "Balanced" means
 | Test pool | GPT-2 perplexity | Burrows' Delta (100 words) |
 |---|---|---|
 | 65 known papers, unbalanced (51 vs 14) | 84.6% (epoch 30) | 89.2% |
-| 65 known papers, balanced, mean over seeds 1–5 | 98.5% (epoch 80), 97.9% (epoch 100) | 92.3% |
+| 65 known papers, balanced, mean over seeds 1–5 | 98.5% (epoch 80), 97.8% (epoch 100) | 92.3% |
 | 77 papers (disputed folded into Madison), balanced, mean over seeds 1–4 | 99.7% (epoch 30) | 97.7% |
 
 ## 1. Known-authorship papers (n = 65)
@@ -98,7 +98,7 @@ The ratio is Hamilton perplexity divided by Madison perplexity. Higher means a s
 ├── CLAUDE.md                                         # Notes for Claude Code
 ├── LICENSE
 ├── docs/                                             # Plans and logs
-│   ├── project_plan.md                               # Governing project plan (phases, gates, rules)
+│   ├── project_plan.md                               # Project role and background
 │   ├── phase_a_plan.md                               # Phase A plan (Federalist screen)
 │   ├── DECISION-LOG.md                               # Interpretation-relevant decisions
 │   └── AI_LOG.md                                     # What Claude wrote or ran, and what was reviewed
